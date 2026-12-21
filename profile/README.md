@@ -35,6 +35,7 @@ Please include the following information in your request:
 
 Upon approval, temporary read-only access to the private
 repository will be granted for three days.
+https://github.com/HVAC-Precooling/hvac-precooling-data
 
 ## Contact
 
